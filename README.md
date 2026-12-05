@@ -61,7 +61,7 @@ Sweep `VDS` with `VGS` stepped to get the **output (drain) characteristics**, or
 
 1. Clone or download the repository:
    ```bash
-   git clone https://github.com/mmhriad/Hossain_Circuit_Design.git
+   git clone https://github.com/mmhriad/Electronic-Circuit-Design.git
    ```
 2. Open TINA-TI and choose **File → Open**.
 3. Select one of the `.TSC` files.
