@@ -1,4 +1,4 @@
-# Hossain Circuit Design
+#TINA-TI Circuit Design
 
 Transistor circuit simulations built in **TINA-TI** (DesignSoft TINA 9.3, Texas Instruments edition). The repository holds three schematics covering the basics of discrete transistor work: a BJT amplifier, BJT output characteristics, and power-MOSFET characteristics.
 
