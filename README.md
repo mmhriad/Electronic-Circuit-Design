@@ -74,7 +74,7 @@ Sweep `VDS` with `VGS` stepped to get the **output (drain) characteristics**, or
 ## Repository structure
 
 ```
-Hossain_Circuit_Design/
+Electronic-Circuit-Design/
 ├── Hossain_269.TSC     # BC548 common-emitter amplifier
 ├── Hossain__269.TSC    # BC547 output characteristics (Ic vs Vce)
 ├── Hossain___269.TSC   # IRF340 MOSFET characteristics (Id vs Vds/Vgs)
